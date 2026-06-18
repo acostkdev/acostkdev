@@ -11,14 +11,14 @@
     </td>
     <!-- Columna Derecha: Título Animado y Datos Oficiales -->
     <td width="75%" style="border: none; vertical-align: middle; padding-left: 20px;">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=false&vCenter=true&width=500&lines=Kevin+Acosta;Computer+Systems+Engineer;Web+%26+Frontend+Specialist;Driven+by+SOLID+%26+Clean+Code" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=false&vCenter=true&width=500&lines=Kevin+Acosta;Computer+Systems+Engineer;Web+%26+Frontend+Focused;Driven+by+SOLID+%26+Clean+Code" alt="Typing SVG" />
       <p style="margin-top: 5px; margin-bottom: 10px;">
         <b>Computer Systems Engineer</b> backed by a rigorous foundation in Computer Science, language theory, and systems architecture.<br>
         Strict advocate for SOLID, DRY, and Clean Code principles, fully adapted to remote and asynchronous engineering cultures.
       </p>
       <p>
-        <a href="mailto:acostkdev@gmail.com">
-          <img src="https://img.shields.io/badge/acostkdev@gmail.com-black?style=flat-square&logo=gmail&logoColor=00B4D8" alt="Email" />
+        <a href="mailto:me@acostk.dev">
+          <img src="https://img.shields.io/badge/Email-me%40acostk.dev-00B4D8?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
         </a>
         <a href="https://www.linkedin.com/in/acostkdev" target="_blank">
           <img src="https://img.shields.io/badge/LinkedIn-acostkdev-0070F3?style=flat-square&logo=linkedin" alt="LinkedIn" />
@@ -36,10 +36,10 @@
     <!-- Columna Izquierda: Tech Stack -->
     <td width="50%" style="border: none; vertical-align: top;">
       <h3>🛠️ Core Stack & Competencies</h3>
-      <p>Strict priority on code maintainability, predictable data layers, and decoupled clean systems. Understanding software behavior from low-level runtime up to high-level network efficiency.</p>
+      <p>Strict priority on code maintainability, predictable data layers, and decoupled clean systems. Understanding software behavior from low-level runtime up to high-level efficiency.</p>
       <!-- Skill Icons en modo oscuro -->
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=ts,js,vue,nuxt,tailwind,nodejs,express,postgres,laravel,docker,linux,git&theme=dark" alt="My Skills" />
+        <img src="https://skillicons.dev/icons?i=nuxt,vue,ts,figma,tailwind,nodejs,mysql,supabase,laravel,docker,git,circleci,tensorflow&theme=dark" alt="My Skills" />
       </a>
     </td>
     <!-- Columna Derecha: Actividad en Código -->
@@ -57,7 +57,7 @@
 #### 📦 Full-Stack Developer @ Alebat *(Madrid, Spain | Remote)* | `Feb 2026 - Present`
 * **Request Engine Abstraction:** Redesigned the frontend-to-api communication core, replacing loose types with a robust type-inference layer to enforce strict compile-time data contracts and eliminate silent failures.
 * **Content Modularization & Security:** Developed a polymorphic, agnostic viewer component for secure document streaming, embedding logical rules to restrict unauthorized downloads and safeguard intellectual property.
-* **DX Optimization:** Implemented an interactive component playground for isolated testing and real-time visualization during development, maximizing precision and elegance.
+* **DX Optimization:** Built an interactive component development environment for isolated testing, visual documentation, and real-time iteration — streamlining integration and reducing feedback loops across the team.
 * **Global Agile Culture:** Collaborated synchronously and asynchronously across an international engineering team, actively applying rigorous Code Reviews to ensure repository health under clean code patterns.
 
 #### 🔧 Full-Stack Programmer @ Rammina Dev & Design *(Denver, CO | Remote)* | `Jun 2025 - Aug 2025`
@@ -75,7 +75,7 @@
 * **The Challenge:** Built a robust academic tutoring management platform. Engineered the schema under strict database normalization patterns (1NF to 3NF) using PostgreSQL to guarantee referential integrity and optimized raw query execution.
 
 #### 📱 [pickitup](https://github.com/acostkdev/pickitup) | `React Native` `TypeScript` `Supabase`
-* **The Challenge:** A distributed, community-driven mobile application for local help exchange and decentralized services. Engineered with end-to-end type safety in TypeScript and fully decoupled cloud infrastructure leveraging Supabase.
+* **The Challenge:** A distributed, community-driven mobile application for local help exchange and decentralized services. Designed the database schema under strict normalization principles with scenario-driven analysis to ensure referential integrity and query efficiency. Built an intelligent matching layer using embeddings and cosine similarity on Supabase to connect help requests with suitable providers.
 
 <hr>
 
@@ -90,11 +90,14 @@
 * **The Pragmatic Architect:** I deeply understand that software is a product built for a specific purpose, not just an intellectual exercise. I am highly drawn to modern SaaS and developer-facing tooling (like Supabase) that solve real engineering friction. Architecture must be precise, optimized, and business-aware, balancing absolute logical rigors with product goals.
 * **Strong Core Foundations:** Having deep technical roots is critical. Official documentation can be broken, incomplete, or legacy; when those inevitable blind spots appear, I rely strictly on core computing concepts to trace manual logic and find answers, rather than feeling lost or guessing.
 * **Pragmatic AI Copiloting:** I use AI as an accelerator to bypass boilerplate, meet tight delivery deadlines, and map structural gaps. However, I treat it strictly as a pattern completion mechanism, not a reasoning tool. True structural ownership and judgment belong exclusively to the engineer.
+* **Principles as Tools, not Dogma:** SOLID, DRY, and Clean Code are essential references, but true engineering is knowing when and why to apply them. Every architectural decision involves tradeoffs — the skill lies in balancing them for the specific context.
 
 <hr>
 
 ## 🌅 Beyond Engineering & Hobbies 
-* 🎧 **Music Culture:** Deeply passionate about music, sound value, and core lyricism.
+* 💚 **Open Source Enthusiast:** Actively learning to contribute meaningfully to the tools I use. Eager to give back to the ecosystem.
+* 🔬 **Engineering & Curiosity:** Deep appreciation for engineering as a creative discipline, mathematics as a language to describe the world, and all sciences as frameworks for understanding reality.
+* 🎧 **Music Culture:** Deeply passionate about music.
 * 🧠 **Philosophy & Thinking:** Driven by critical thinking, structural analysis, and philosophical frameworks to solve logic problems.
 * 🏐 **Sports & Fitness:** Active volleyball practitioner and sports enthusiast.
 * 🚀 **Professional Growth & Vision:** Currently aiming to anchor myself in an engineering environment that truly values technical contribution, where I can provide early-stage architectural value while building a stable, prosperous, and growth-oriented professional life.
@@ -102,6 +105,5 @@
 ---
 
 <p align="center">
-  <i>"I don't just write code that 'works' today; I build software designed for the true cost of its maintenance tomorrow."</i><br>
   ☕ <b>Lets code, mate!</b>
 </p>
